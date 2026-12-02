@@ -98,10 +98,11 @@ Liquefaction Paper \#1: [Zhu et al., 2024](https://doi.org/10.1021/acs.estlett.4
 
 ## Interpretable models for fire season intensity
 
-We investigated the relationship between climate variability and fire-season carbon monoxide (CO) enhancements in Maritime Southeast Asia (MSEA). Using satellite observations from 2001 to 2019, we built interpretable statistical models that relate weekly CO anomalies to major climate modes, including ENSO, the Indian Ocean Dipole, and the Madden–Julian Oscillation. ENSO explained the most variability in atmospheric CO, but we found that including nonlinear effects and interactions among climate indices significantly improved the models. Our results show that interpretable models can robustly quantify the impact of large-scale climate patterns on seasonal fire intensity and CO emissions in MSEA. Our approach provides a framework for projecting how climate variability may influence future biomass burning and atmospheric pollution under climate change. There have been two papers from this project. Papers that I was involved in are bolded below.
+We investigated the relationship between climate variability and fire-season carbon monoxide (CO) enhancements in Maritime Southeast Asia (MSEA). Using satellite observations from 2001 to 2019, we built interpretable statistical models that relate weekly CO anomalies to major climate modes, including ENSO, the Indian Ocean Dipole, and the Madden–Julian Oscillation. ENSO explained the most variability in atmospheric CO, but we found that including nonlinear effects and interactions among climate indices significantly improved the models. Our results show that interpretable models can robustly quantify the impact of large-scale climate patterns on seasonal fire intensity and CO emissions in MSEA. Our approach provides a framework for projecting how climate variability may influence future biomass burning and atmospheric pollution under climate change. There have been three papers from this project. Papers that I was involved in are bolded below.
 
 Models for all Southern Hemisphere fire regions: [Buchholz et al., 2018](https://doi.org/10.1029/2018JD028438)   
 **Updated model for Maritime Southeast Asia**: [Daniels et al., 2022](https://doi.org/10.1029/2022JD036774)
+**Updated model for Southeast Australia**: [Peterson et al., 2026](https://doi.org/10.1029/2026GL123869)
 
 <div style="text-align: center;">
   <img src="/images/research_page/co_modeling.png" style="max-width: 100%; height: auto;">
