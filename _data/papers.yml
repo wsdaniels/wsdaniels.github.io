@@ -88,6 +88,10 @@ categories:
       - Dorit Hammerling
       year: 2026
       venue: "Geophysical Research Letters"
+      volumeissue: 53(23), e2026GL123869
+      links:
+        - text: "GRL"
+          url: https://doi.org/10.1029/2026GL123869
 
     - title: "Future methane measurement campaigns require basin-specific sampling strategies"
       authors:
